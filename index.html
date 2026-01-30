@@ -30,7 +30,7 @@
     <div id="root"></div>
     
     <!-- Hidden Netlify Forms for SPA -->
-    <form name="booking" method="POST" netlify netlify-honeypot="bot-field" hidden>
+    <form name="booking" method="POST" netlify netlify-honeypot="bot-field">
       <input type="text" name="name" />
       <input type="tel" name="phone" />
       <input type="email" name="email" />
@@ -42,14 +42,14 @@
       <input name="bot-field" />
     </form>
 
-    <form name="callback" method="POST" netlify netlify-honeypot="bot-field" hidden>
+    <form name="callback" method="POST" netlify netlify-honeypot="bot-field">
       <input type="text" name="name" />
       <input type="tel" name="phone" />
       <input type="hidden" name="form-name" value="callback" />
       <input name="bot-field" />
     </form>
 
-    <form name="consultation" method="POST" netlify netlify-honeypot="bot-field" hidden>
+    <form name="consultation" method="POST" netlify netlify-honeypot="bot-field">
       <input type="text" name="name" />
       <input type="tel" name="phone" />
       <input type="email" name="email" />
